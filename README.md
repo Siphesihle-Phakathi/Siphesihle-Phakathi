@@ -1,5 +1,7 @@
 # 👋 Hi, I'm Siphesihle
 
+🌐 **My portfolio (GitHub Pages):** [siphesihle-phakathi.github.io](https://siphesihle-phakathi.github.io/)
+
 
 
 I am a Diploma in ICT Communication Networks student seeking a **Work Integrated Learning (WIL)** opportunity to gain practical experience in the IT industry. I have completed certifications in IT support, networking, and cybersecurity, and I am eager to apply my knowledge in a real working environment while learning and growing as an IT professional.
